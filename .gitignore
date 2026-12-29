@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +222,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+# Большие файлы логов — не пушим в репо
+
+
+*.csv
+__pycache__/
+*.pyc
+.streamlit/
+venv/
+.env
+>>>>>>> 4d0aa05 (1 save)
